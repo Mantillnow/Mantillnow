@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="278" viewBox="0 0 640 278" role="img" aria-labelledby="title description">
+  <title id="title">Manuel Shaji</title>
+  <desc id="description">Cloud Infrastructure · DevOps · Software Engineering. Engineering reliable systems. Automating complexity. Building for scale.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#263851" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="panel">
+      <stop stop-color="#0c1016"/>
+      <stop offset="1" stop-color="#141d2b"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#0c1016"/>
+      <stop offset=".66" stop-color="#0c1016" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#0c1016" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="panel-edge">
+      <rect x="1" y="1" width="638" height="276" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#panel-edge)">
+    <rect width="640" height="278" fill="url(#panel)"/>
+    <rect width="640" height="278" fill="url(#grid)"/>
+    <rect width="640" height="278" fill="url(#fade)"/>
+    <g transform="translate(505 43)" fill="none" stroke="#4f709b" stroke-width="1.25">
+      <path d="M0 37H40V14H116M40 37V85H84V118H140M40 85H0V157H84V118M0 157V200H140"/>
+      <path d="M84 118H120V78H140M116 14V48H140"/>
+      <rect x="32" y="29" width="16" height="16" rx="3" fill="#162538" stroke="#82baff"/>
+      <rect x="76" y="110" width="16" height="16" rx="3" fill="#162538" stroke="#82baff"/>
+      <circle cx="0" cy="157" r="4" fill="#82baff"/>
+      <circle cx="116" cy="14" r="4" fill="#82baff"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="638" height="276" rx="14" fill="none" stroke="#3b4b60"/>
+  <rect x="39" y="36" width="36" height="3" rx="1.5" fill="#82baff"/>
+  <g font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+    <text x="36" y="109" font-size="62" font-weight="750" letter-spacing="1" fill="#f2f6fc">MANUEL SHAJI</text>
+    <text x="39" y="151" font-size="26" font-weight="600" fill="#a7cdff">Cloud Infrastructure · DevOps ·</text>
+    <text x="39" y="180" font-size="26" font-weight="600" fill="#a7cdff">Software Engineering</text>
+    <text x="39" y="221" font-size="25" fill="#bdcadc">Engineering reliable systems.</text>
+    <text x="39" y="252" font-size="25" fill="#bdcadc">Automating complexity. Building for scale.</text>
+  </g>
+</svg>
