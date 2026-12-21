@@ -35,9 +35,9 @@ A full-stack application for organizing and sharing notes. The Express backend s
 <details>
 <summary>Repository links and update dates</summary>
 
+- [Smart Notes](https://github.com/Mantillnow/Smart-Notes) · Dec 19, 2026
 - [Sudoku](https://github.com/Mantillnow/sudoku) · Nov 28, 2026
 - [Tic-tac-toe](https://github.com/Mantillnow/tic-tac-toe) · Jul 15, 2026
-- [Smart Notes](https://github.com/Mantillnow/Smart-Notes) · Mar 27, 2026
 
 </details>
 <!-- activity:end -->

@@ -6,13 +6,13 @@
     <text x="34" y="47" font-weight="650" fill="#a7cdff">Latest repository pushes</text>
     <path d="M34 66H646" stroke="#40516a"/>
     <circle cx="42" cy="105" r="5" fill="#82baff"/>
-    <text x="66" y="112" fill="#f2f6fc">Sudoku</text>
-    <text x="646" y="112" text-anchor="end" fill="#bed2ec">Nov 28, 2026</text>
+    <text x="66" y="112" fill="#f2f6fc">Smart Notes</text>
+    <text x="646" y="112" text-anchor="end" fill="#bed2ec">Dec 19, 2026</text>
     <circle cx="42" cy="160" r="5" fill="#82baff"/>
-    <text x="66" y="167" fill="#f2f6fc">Tic-tac-toe</text>
-    <text x="646" y="167" text-anchor="end" fill="#bed2ec">Jul 15, 2026</text>
+    <text x="66" y="167" fill="#f2f6fc">Sudoku</text>
+    <text x="646" y="167" text-anchor="end" fill="#bed2ec">Nov 28, 2026</text>
     <circle cx="42" cy="215" r="5" fill="#82baff"/>
-    <text x="66" y="222" fill="#f2f6fc">Smart Notes</text>
-    <text x="646" y="222" text-anchor="end" fill="#bed2ec">Mar 27, 2026</text>
+    <text x="66" y="222" fill="#f2f6fc">Tic-tac-toe</text>
+    <text x="646" y="222" text-anchor="end" fill="#bed2ec">Jul 15, 2026</text>
   </g>
 </svg>
